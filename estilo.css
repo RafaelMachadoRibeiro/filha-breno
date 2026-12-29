@@ -149,6 +149,20 @@ footer button{font:inherit;color:inherit;background:none;border:0;text-decoratio
 .info li{justify-content:center}
 .info span{min-width:0}
 
+.info a{overflow-wrap:anywhere}
+
+/* Biolink */
+.bio{background:var(--tint);min-height:100vh}
+.bio main{max-width:440px;padding:40px 0 48px;text-align:center}
+.bio .logo{justify-content:center;margin-bottom:14px}
+.bio h1{font-size:1.5rem;margin-bottom:6px}
+.bio p{color:var(--muted)}
+.bio .stack{display:grid;gap:12px;margin:24px 0 32px}
+.bio .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.bio .card h2{font-size:1.25rem;margin-bottom:8px}
+.bio address{font-style:normal;color:var(--muted)}
+.bio .card .stack{margin:18px 0 0}
+
 .doc{max-width:720px;padding:64px 0 96px}
 .doc h1{font-size:clamp(2rem,4.5vw,2.8rem);margin-bottom:12px}
 .doc h2{font-size:1.35rem;margin:40px 0 12px}
