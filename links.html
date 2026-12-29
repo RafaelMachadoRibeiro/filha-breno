@@ -9,10 +9,33 @@
 <meta property="og:description" content="WhatsApp, endereço e como chegar.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1a2f'/%3E%3Cpath d='M9 24h12l10 22C34 28 42 15 57 12 45 21 38 36 33 55h-8z' fill='%2329a3f5'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
-<link href="estilo.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#eef6fd;color:#13233c;line-height:1.65;min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #29a3f5;outline-offset:3px}
+main{width:min(440px,100% - 40px);margin-inline:auto;padding:40px 0 48px;text-align:center}
+h1,h2{color:#0a1a2f;line-height:1.15;letter-spacing:-.025em;text-wrap:balance;font-weight:800}
+h1{font-size:1.5rem;margin-bottom:6px}
+h2{font-size:1.25rem;margin-bottom:8px}
+p,address{color:#4b5c76;font-style:normal}
+.logo{display:flex;align-items:center;justify-content:center;gap:9px;color:#0a1a2f;margin-bottom:14px}
+.logo svg{width:40px;height:37px;flex:none}
+.logo b{display:block;font-size:1.28rem;font-weight:500;letter-spacing:.07em;line-height:1}
+.logo small{display:block;font-size:.7rem;letter-spacing:.27em;line-height:1;margin-top:5px}
+.stack{display:grid;gap:12px;margin:24px 0 32px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:13px 20px;border-radius:14px;border:2px solid #0f67c6;font-weight:800;text-decoration:none}
+.primary{background:#0f67c6;color:#fff}
+.primary:hover{background:#0b52a0}
+.secondary{background:#fff;color:#0f67c6}
+.secondary:hover{background:#eef6fd}
+.card{background:#fff;border:1px solid #d8e5f2;border-radius:20px;padding:24px}
+.card .stack{margin:18px 0 0}
+.foot{margin-top:28px;font-size:.84rem}
+</style>
 </head>
-<body class="bio">
-<main class="wrap">
+<body>
+<main>
   <div class="logo"><svg viewBox="6 8 54 50" aria-hidden="true"><path d="M9 24h12l10 22-6 9z" fill="#0f67c6"/><path d="M25 55C28 30 39 13 58 11 45 21 37 36 33 55z" fill="#29a3f5"/></svg><span><b>VÉRTICE</b><small>contabilidade</small></span></div>
   <h1>Contabilidade próxima, negócios em evolução.</h1>
   <p>MEI, ME, EPP e abertura de empresa em Serra, ES.</p>
@@ -22,7 +45,7 @@
     <a class="btn secondary" href="https://www.instagram.com/verticecontabilidade.es/" target="_blank" rel="noopener">Instagram</a>
     <a class="btn secondary" href="mailto:verticecontabilidade.es@gmail.com">Enviar e-mail</a>
   </div>
-  <section class="card" style="padding:24px">
+  <section class="card">
     <h2>Como chegar</h2>
     <address>Rua dos Bem-te-vis, 87<br>Morada de Laranjeiras, Serra – ES<br>CEP 29166-767</address>
     <div class="stack">
@@ -30,7 +53,7 @@
       <a class="btn secondary" href="https://waze.com/ul?q=Rua%20dos%20Bem-te-vis%2087%20Morada%20de%20Laranjeiras%20Serra%20ES&amp;navigate=yes" target="_blank" rel="noopener">Abrir no Waze</a>
     </div>
   </section>
-  <p style="margin-top:28px;font-size:.84rem">CNPJ 69.586.012/0001-46 · <a href="privacidade.html">Privacidade</a></p>
+  <p class="foot">CNPJ 69.586.012/0001-46 · <a href="privacidade.html">Privacidade</a></p>
 </main>
 </body>
 </html>
