@@ -136,6 +136,19 @@ footer button{font:inherit;color:inherit;background:none;border:0;text-decoratio
 .float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#0b7a3b;display:grid;place-items:center;box-shadow:0 10px 24px -6px #0007}
 .float svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
+/* Alinhamento centralizado */
+.trio a,.services li,.who-for div,.timeline li,.split>div,.values li{text-align:center}
+.trio .top{justify-content:center}
+.services li,.values li{flex-direction:column;align-items:center}
+.services li{gap:12px}
+.values{grid-template-columns:1fr 1fr;gap:32px 24px}
+.values li{gap:8px}
+.timeline li{padding:24px 12px 0}
+.timeline li::before{left:50%;translate:-50%}
+.info{justify-items:center}
+.info li{justify-content:center}
+.info span{min-width:0}
+
 .doc{max-width:720px;padding:64px 0 96px}
 .doc h1{font-size:clamp(2rem,4.5vw,2.8rem);margin-bottom:12px}
 .doc h2{font-size:1.35rem;margin:40px 0 12px}
@@ -161,10 +174,13 @@ footer button{font:inherit;color:inherit;background:none;border:0;text-decoratio
   .trio,.services{grid-template-columns:1fr}
   .actions .btn{width:100%}
   form{padding:22px}
-  footer{padding-bottom:96px}
+  footer{padding-bottom:96px;text-align:center}
+  footer .wrap{flex-direction:column}
+  .links{justify-content:center}
 }
 @media (max-width:460px){
   .who-for,.timeline{grid-template-columns:1fr}
   .who-for div+div{border-left:0;border-top:1px solid var(--line)}
+  .values{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,.chat.play .msg{animation:none!important;transition:none!important}}
